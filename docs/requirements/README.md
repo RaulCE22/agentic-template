@@ -7,4 +7,4 @@ Los requisitos describen comportamiento observable y criterios de aceptación; n
 | ID | Requisito | Estado |
 |---|---|---|
 
-Utiliza `npm run new:requirement -- <slug>` para crear el siguiente borrador numerado.
+Utiliza `pnpm run new:requirement -- <slug>` para crear el siguiente borrador numerado.

@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "description": "Proyecto iniciado desde la plantilla agéntica. Rellenar nombre y descripción al aplicar bootstrap-project.",
+  "packageManager": "pnpm@10.28.2",
   "type": "module",
   "scripts": {
     "verify": "bash scripts/engineering/verify.sh",

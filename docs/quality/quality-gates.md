@@ -5,7 +5,7 @@ La calidad se demuestra mediante comprobaciones ejecutables y criterios de acept
 ## Núcleo
 
 ```bash
-npm run verify
+pnpm run verify
 ```
 
 Valida los archivos obligatorios, los enlaces Markdown locales y los metadatos de las skills.

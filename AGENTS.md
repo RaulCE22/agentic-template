@@ -67,7 +67,7 @@ El proyecto se trabaja con Cursor Agent, OpenAI Codex, Google Gemini CLI y Anthr
 
 ## Comandos
 
-- `pnpm run verify` (o `npm run verify`): validación del repositorio.
+- `pnpm run verify`: validación del repositorio.
 - `pnpm run new:requirement -- <slug>`
 - `pnpm run new:adr -- <slug>`
 - `pnpm run new:plan -- <slug>`

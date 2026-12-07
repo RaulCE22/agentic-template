@@ -12,12 +12,12 @@ Base reutilizable para iniciar proyectos con un flujo de trabajo guiado por agen
 1. Crea un repositorio nuevo desde esta plantilla en GitHub (o copia la carpeta).
 2. Abre el agente en la raíz del proyecto y pide que aplique la skill `bootstrap-project`. Te preguntará el nombre, el propósito y el pack a aplicar.
 3. Revisa `AGENTS.md`, `docs/product/vision.md` y `docs/architecture/overview.md`, que quedan con placeholders.
-4. Ejecuta `npm run verify` para comprobar la documentación.
+4. Ejecuta `pnpm install` y después `pnpm run verify` para comprobar la documentación.
 
 ## Comprobaciones
 
 ```bash
-npm run verify
+pnpm run verify
 ```
 
 Valida la existencia de los archivos obligatorios, los enlaces Markdown locales y los metadatos de las skills.
